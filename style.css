@@ -1,0 +1,452 @@
+
+body {
+    background: linear-gradient(135deg, #ffe0f7, #f5f5f5);
+    font-family: 'Poppins', sans-serif;
+}
+
+.auth-card {
+    width: 380px;
+    min-height: 540px;
+    padding: 30px 25px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(255, 105, 180, 0.3);
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.logo-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: -20px;
+    margin-bottom: -10px;
+}
+
+.logo {
+    width: 100px;
+    height: auto;
+    display: block;
+   
+}
+
+.signup .logo {
+    width: 90px; 
+}
+
+
+.input-wrapper {
+    position: relative;
+    margin-bottom: 15px;
+}
+
+.input-wrapper .input-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.2rem;
+    color: #ff69b4;
+}
+
+.input-wrapper .form-control {
+    width: 100%;
+    padding-left: 45px;
+    height: 45px;
+    border-radius: 50px;
+    box-shadow: none;
+}
+
+.input-wrapper .form-control:focus {
+    border-color: #ff69b4;
+    box-shadow: 0 0 0 0.2rem rgba(255,105,180,0.2);
+}
+
+.btn-pink {
+    background: linear-gradient(45deg, #ff69b4, #ff4fa3);
+    border: none;
+    border-radius: 50px;
+    color: white;
+    padding: 10px 0;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+h4 {
+    font-weight: 600;
+    color: #ff69b4;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+a {
+    color: #ff69b4;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+.input-wrapper .form-control {
+    padding-left: 45px;   /* keeps space for the icon */
+    font-size: 15px;      /* adjust text size */
+    height: 50px;         /* controls input height */
+    line-height: 1.5;  /* let text align naturally */
+}
+
+.form-control::placeholder {
+    font-size: 15px;      /* match input text size */
+    color: #999;          /* softer placeholder color */
+    line-height: normal;  /* remove forced vertical stretch */
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+}
+
+.forgot-link {
+    color: #ff69b4;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.forgot-link:hover {
+    color: #ff1493;
+    text-decoration: underline;
+}
+
+
+/* ADMIN DASHBOARD  */
+
+.admin-layout {
+    background: #ffe6f2; 
+    min-height: 100vh;
+    font-family: 'Playfair Display', 'Poppins', serif;
+}
+
+.admin-layout .sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #ff69b4, #ff4fa3);
+    color: white;
+    position: fixed;
+}
+
+.admin-layout .sidebar a {
+    color: white;
+    font-weight: 500;
+    padding: 12px 15px;
+    display: block;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.admin-layout .sidebar a:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+.admin-layout .sidebar a.active {
+     background: rgba(255,255,255,0.3); 
+    border-left: 4px solid #ffc0cb;      
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.card-pink{
+    background: white;
+    box-shadow: 0 4px 15px rgba(197, 80, 139, 0.25);
+}
+
+.icon-pink{
+    color:#c5508b;
+}
+
+.card h6{
+    color: #000;
+    font-weight: 600;
+}
+
+.card h3{
+    color: #000;
+}
+.card-pink:hover{
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+.admin-layout .flex-grow-1 {
+    margin-left: 250px;
+    padding: 15px;
+}
+
+.admin-layout .topbar {
+    margin: 15px;
+}
+
+.admin-layout .topbar {
+    background: white;
+    padding: 15px 25px;
+    border-radius: 15px;
+    margin: 15px; 
+    margin-left: 0; 
+    box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+
+.topbar-logo {
+  width: 60px;
+  height: 60px;
+}
+.admin-layout .navbar {
+    margin: 0 15px 20px 0;
+}
+.admin-layout .navbar {
+    background: white;
+    border-radius: 15px;
+    margin: 0 15px 20px 15px;
+    padding: 10px 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+
+.admin-layout .navbar .nav-link.active {
+    background-color: #ff69b4;      
+    color: white !important;    
+    border-radius: 8px;           
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1); 
+}
+
+
+.admin-layout .navbar .nav-link:hover {
+    background-color: rgba(255, 105, 180, 0.1); 
+    color: #ff69b4; 
+    border-radius: 8px; 
+    transition: all 0.3s ease; 
+}
+
+.admin-layout .card {
+    background: white;
+    border: none;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    padding: 20px;
+}
+
+
+.admin-layout table {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.05);
+}
+
+
+.table-header {
+    background: linear-gradient(180deg, #ff69b4, #ff4fa3);
+}
+
+.table-header th {
+    color: black;
+    font-weight: 600;
+    border-bottom: 3px solid #c5508b;
+    border-top: 3px solid #c5508b;
+}
+
+.admin-layout .chart-box {
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+    color: #888;
+}
+
+.admin-layout .sidebar a {
+    transition: all 0.3s ease;
+}
+.admin-layout .sidebar a:hover {
+    background: rgba(255,255,255,0.2);
+    transform: translateX(5px);
+}
+
+.admin-layout .topbar .logo{
+    width:140px;
+    height:auto;
+}
+
+h2, h4, h5 {
+    font-family: 'Playfair Display', serif;
+    color: #d63384;
+}
+
+p, span, label, a {
+    font-family: 'Poppins', sans-serif;
+}
+
+.table-header {
+  background-color: #ff69b4; 
+  color: white;             
+}
+
+
+.status-box {
+  display: inline-block;
+  background-color: transparent;   
+  color: #333;                    
+  border: 1px solid #ff69b4;       
+  padding: 0.4em 0.8em;
+  border-radius: 5px;
+  font-weight: 500;
+  width: 140px;                  
+  text-align: center;             
+}
+
+.card {
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.card:hover h6 {
+    color: #ff1493; 
+}
+
+.card:hover i {
+    color: #ff69b4; 
+}
+
+
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #ff69b4, #ff4fa3);
+}
+
+
+.branding {
+  background-color: #ffe6f0;
+  border-radius: 10px;
+}
+.branding h4 {
+  color: #ff1493;
+  font-family: 'Poppins', sans-serif;
+}
+.branding small {
+  color: #ff4fa3;
+  font-family: 'Poppins', sans-serif;
+}
+
+.logout-link {
+  color: white;
+}
+
+.topbar {
+  background-color: #ffffff;
+}
+
+.card-pink {
+  background-color: #ffe6f0;
+}
+.icon-pink {
+  color: #ff1493;
+}
+
+.table-header {
+  background-color: #ff69b4;
+  color: white;
+}
+
+.admin-layout .sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #ff69b4, #ff4fa3);
+  color: white;
+  position: fixed;
+}
+
+.admin-layout .sidebar .branding {
+  background-color: #ffe6f0;
+  border-radius: 10px;
+  text-align: center;
+  padding: 1rem;
+}
+
+.admin-layout .sidebar .branding h4 {
+  color: #ff1493;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+}
+
+.admin-layout .sidebar .branding small {
+  color: #ff4fa3;
+  font-family: 'Poppins', sans-serif;
+}
+
+.profile-card img {
+  width: 240px;
+  height: 290px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 1rem auto;
+}
+
+.profile-card h5 {
+  font-weight: 600;
+  color: #d63384;
+}
+
+.profile-card p {
+  font-size: 14px;
+  color: #6c757d;
+  margin-bottom: 0.75rem;
+}
+
+.user-info-card .form-label {
+  font-weight: 500;
+  color: #d63384;
+}
+
+.user-info-card .form-control {
+  border-radius: 10px;
+  box-shadow: none;
+}
+
+.user-info-card .form-control:focus {
+  border-color: #ff69b4;
+  box-shadow: 0 0 0 0.2rem rgba(255,105,180,0.2);
+}
+
+.pink-icon {
+    color: #ff1493;
+}
+
+/* style.css */
+.input-wrapper {
+    position: relative;
+    margin-bottom: 15px; /* spacing between inputs */
+}
+
+.input-wrapper .form-control {
+    padding-left: 40px; /* creates space so text doesn't overlap icons */
+    font-size: 14px;    /* adjust placeholder text size */
+    height: 45px;       /* control input box height */
+}
+
+.input-wrapper .input-icon {
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888; /* icon color */
+}
